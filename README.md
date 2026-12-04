@@ -28,6 +28,7 @@ Uses synthetic data only.
 
 ## Project layout
 cva_xva_project/
+
     ├── pyproject.toml
     ├── requirements.txt
     ├── README.md
